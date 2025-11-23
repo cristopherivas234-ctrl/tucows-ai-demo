@@ -1,0 +1,5 @@
+Tucows Domains es el registrador mayorista de dominios más grande del mundo.
+Su misión es mantener la salud y neutralidad de Internet.
+Las marcas principales de Tucows son: Ascio, Enom, Hover y OpenSRS.
+Actualmente, Tucows tiene empleados en más de 20 países y operan con una filosofía de "primero las personas".
+El equipo de ingeniería busca integrar herramientas de IA como Ollama y LLaMA 3.2 para mejorar sus servicios.
